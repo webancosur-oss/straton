@@ -9,6 +9,11 @@ const nextConfig: NextConfig = {
   ],
 
   images: {
+    // Las imágenes de /public ya están en WebP y a tamaño web, así que
+    // se sirven tal cual. Evita depender de la cuota de optimización de
+    // Vercel: al agotarse, /_next/image responde 402 y la foto no carga.
+    unoptimized: true,
+
     formats: [
       "image/avif",
       "image/webp",
