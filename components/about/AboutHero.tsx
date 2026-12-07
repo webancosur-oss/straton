@@ -10,8 +10,8 @@ export default function AboutHero() {
     <section className={styles.hero}>
       <div className={styles.background}>
         <Image
-          src="/images/about/ingeniera-obra.webp"
-          alt="Ingeniera de STRATON frente a una obra"
+          src="/images/about/equipo-straton-azotea.webp"
+          alt="Equipo de STRATON reunido en la azotea de una obra con la ciudad de fondo"
           fill
           priority
           sizes="100vw"

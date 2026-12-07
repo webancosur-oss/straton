@@ -266,3 +266,12 @@
     grid-column: auto;
   }
 }
+/* =====================================
+   ESPACIO PARA LA BARRA INFERIOR
+===================================== */
+
+@media (max-width: 900px) {
+  .footer {
+    padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px));
+  }
+}

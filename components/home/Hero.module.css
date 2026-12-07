@@ -32,7 +32,7 @@
   height: 100%;
 
   background-image:
-    url('/images/hero/obra-atardecer.webp');
+    url('/images/hero/equipo-straton-vista-ciudad.webp');
 
   background-size: cover;
   background-position: center 45%;
@@ -481,7 +481,7 @@
   }
 
   .backgroundImage {
-    background-position: 58% center;
+    background-position: 72% center;
   }
 
   .overlay {

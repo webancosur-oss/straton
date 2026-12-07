@@ -10,8 +10,8 @@ export default function ServicesHero() {
     <section className={styles.hero}>
       <div className={styles.background}>
         <Image
-          src="/images/services/ingeniero-obra.webp"
-          alt="Ingeniero de STRATON supervisando una obra"
+          src="/images/services/ingeniero-coordinando-torre.webp"
+          alt="Ingeniero de STRATON coordinando por radio frente a una torre en construcción"
           fill
           priority
           sizes="100vw"

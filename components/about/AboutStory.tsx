@@ -31,8 +31,8 @@ export default function AboutStory() {
             <div className={styles.content}>
               <div className={styles.visual}>
                 <Image
-                  src="/images/about/fachada-jardineras.webp"
-                  alt="Arquitectura contemporánea y construcción"
+                  src="/images/about/operario-straton-altura.webp"
+                  alt="Operario de STRATON trabajando en altura con arnés y línea de vida"
                   fill
                   sizes="(max-width: 850px) 100vw, 55vw"
                   className={styles.image}

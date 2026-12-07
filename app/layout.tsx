@@ -1,6 +1,8 @@
 import type { Metadata } from 'next';
 import './globals.css';
 
+import BottomBar from '@/components/layout/BottomBar';
+
 export const metadata: Metadata = {
   title: {
     default: 'STRATON | Ingeniería, Construcción y Gestión',
@@ -25,7 +27,11 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="es">
-      <body>{children}</body>
+      <body>
+        {children}
+
+        <BottomBar />
+      </body>
     </html>
   );
 }

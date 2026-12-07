@@ -30,7 +30,7 @@
   height: 100% !important;
 
   object-fit: cover;
-  object-position: center top;
+  object-position: center 80%;
 
   transform: scale(1.01);
 
@@ -107,7 +107,7 @@
 
 @media (max-width: 600px) {
   .backgroundImage {
-    object-position: 80% top;
+    object-position: 62% center;
   }
 
   .hero {
